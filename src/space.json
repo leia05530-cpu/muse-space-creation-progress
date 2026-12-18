@@ -1,0 +1,8 @@
+{
+  "description": "纸质手帐日历、每日日记、漫画进度、cos道具制作进度。",
+  "entry": "client/dist/index.html",
+  "name": "创作进度合集",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "creation-progress"
+}

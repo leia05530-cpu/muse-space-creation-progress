@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "创作进度合集",
+  "version": "1.0.0",
+  "category": "自媒体",
+  "tags": [
+    "创作手帐",
+    "漫画进度",
+    "道具制作"
+  ],
+  "summary": "手帐日历日记，漫画与cos道具进度一处管",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

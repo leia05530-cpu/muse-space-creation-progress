@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px; --text-xs--line-height: 16px;
+  --text-sm: 14px; --text-sm--line-height: 20px;
+  --text-base: 16px; --text-base--line-height: 24px;
+  --text-lg: 18px; --text-lg--line-height: 28px;
+  --text-xl: 20px; --text-xl--line-height: 28px;
+  --text-2xl: 24px; --text-2xl--line-height: 32px;
+  --text-3xl: 30px; --text-3xl--line-height: 36px;
+  --text-4xl: 36px; --text-4xl--line-height: 40px;
+  --text-5xl: 48px; --text-5xl--line-height: 52px;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #efe7d7;
+  --surface: #f8f3e8;
+  --paper: #fbf7ec;
+  --text: #2e2a24;
+  --dim: #7a6f5c;
+  --border: #ddd0b8;
+  --grid: #e7dcc4;
+  --accent: #b23a2e;
+  --on-accent: #fff7ea;
+  --indigo: #35507a;
+  --mustard: #c98f2d;
+  --teal: #2f6f63;
+  --radius: 10px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1d1913;
+    --surface: #2a241b;
+    --paper: #2f2820;
+    --text: #ece2cf;
+    --dim: #a99a80;
+    --border: #453a2c;
+    --grid: #3a3126;
+    --accent: #e0654f;
+    --on-accent: #2a140f;
+    --indigo: #8fb0dd;
+    --mustard: #e0b45c;
+    --teal: #6fc2b0;
+  }
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+  body { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+}
+
+.font-hand { font-family: "LXGW WenKai", "Kaiti SC", "STKaiti", "KaiTi", serif; }
+.paper-grid {
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+.tape {
+  background: color-mix(in srgb, var(--mustard) 55%, transparent);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.12);
+}
+.stamp {
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  border-radius: 6px;
+  transform: rotate(-4deg);
+}
+input, select, textarea { color: var(--text); }
